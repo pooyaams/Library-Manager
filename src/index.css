@@ -1,1 +1,28 @@
 @import "tailwindcss";
+
+@font-face {
+    font-family: 'inter-regular';
+    src: url('/fonts/Inter_18pt-Regular.ttf');
+}
+
+@font-face {
+    font-family: 'inter-medium';
+    src: url('/fonts/Inter_18pt-Medium.ttf');
+}
+
+@font-face {
+    font-family: 'inter-bold';
+    src: url('/fonts/Inter_18pt-Bold.ttf');
+}
+
+@font-face {
+    font-family: 'inter-semibold';
+    src: url('/fonts/Inter_18pt-SemiBold.ttf');
+}
+
+@theme {
+    --font-inter: "inter-regular";
+    --font-inter-mediium: "inter-medium";
+    --font-inter-bold: "inter-bold";
+    --font-inter-semibold: "inter-semibold";
+}
