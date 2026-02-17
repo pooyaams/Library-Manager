@@ -1,0 +1,414 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Book Title 1",
+      "author": "George Lambert",
+      "cover": "https://picsum.photos/seed/book1/300/450",
+      "publishedDate": "2011/06/18",
+      "isbn": "978-1-4028-9401",
+      "genre": "Science Fiction",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Fatemeh Hosseini",
+        "returnDate": "2026/03/18"
+      }
+    },
+    {
+      "id": "2",
+      "title": "Book Title 2",
+      "author": "Clara Evans",
+      "cover": "https://picsum.photos/seed/book2/300/450",
+      "publishedDate": "2012/01/24",
+      "isbn": "978-1-4028-9402",
+      "genre": "Horror",
+      "status": "Available"
+    },
+    {
+      "id": "3",
+      "title": "Book Title 3",
+      "author": "Marcus Cole",
+      "cover": "https://picsum.photos/seed/book3/300/450",
+      "publishedDate": "2014/07/24",
+      "isbn": "978-1-4028-9403",
+      "genre": "Technology",
+      "status": "Available"
+    },
+    {
+      "id": "4",
+      "title": "Book Title 4",
+      "author": "Emily Green",
+      "cover": "https://picsum.photos/seed/book4/300/450",
+      "publishedDate": "2020/10/05",
+      "isbn": "978-1-4028-9404",
+      "genre": "Romance",
+      "status": "Available"
+    },
+    {
+      "id": "5",
+      "title": "Book Title 5",
+      "author": "Elena Rossi",
+      "cover": "https://picsum.photos/seed/book5/300/450",
+      "publishedDate": "2023/08/27",
+      "isbn": "978-1-4028-9405",
+      "genre": "Adventure",
+      "status": "Available"
+    },
+    {
+      "id": "6",
+      "title": "Book Title 6",
+      "author": "Lucas Hill",
+      "cover": "https://picsum.photos/seed/book6/300/450",
+      "publishedDate": "2016/03/07",
+      "isbn": "978-1-4028-9406",
+      "genre": "Romance",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Ali Rezaei",
+        "returnDate": "2026/03/02"
+      }
+    },
+    {
+      "id": "7",
+      "title": "Book Title 7",
+      "author": "Oliver Adams",
+      "cover": "https://picsum.photos/seed/book7/300/450",
+      "publishedDate": "2023/02/24",
+      "isbn": "978-1-4028-9407",
+      "genre": "Drama",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Ali Rezaei",
+        "returnDate": "2026/03/05"
+      }
+    },
+    {
+      "id": "8",
+      "title": "Book Title 8",
+      "author": "Ava Thompson",
+      "cover": "https://picsum.photos/seed/book8/300/450",
+      "publishedDate": "2020/08/30",
+      "isbn": "978-1-4028-9408",
+      "genre": "Thriller",
+      "status": "Available"
+    },
+    {
+      "id": "9",
+      "title": "Book Title 9",
+      "author": "Liam Carter",
+      "cover": "https://picsum.photos/seed/book9/300/450",
+      "publishedDate": "2016/02/11",
+      "isbn": "978-1-4028-9409",
+      "genre": "Mystery",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Reza Moradi",
+        "returnDate": "2026/03/06"
+      }
+    },
+    {
+      "id": "10",
+      "title": "Book Title 10",
+      "author": "Charlotte Baker",
+      "cover": "https://picsum.photos/seed/book10/300/450",
+      "publishedDate": "2013/03/19",
+      "isbn": "978-1-4028-9410",
+      "genre": "Biography",
+      "status": "Available"
+    },
+    {
+      "id": "11",
+      "title": "Book Title 11",
+      "author": "Amelia Scott",
+      "cover": "https://picsum.photos/seed/book11/300/450",
+      "publishedDate": "2016/06/24",
+      "isbn": "978-1-4028-9411",
+      "genre": "Mystery",
+      "status": "Available"
+    },
+    {
+      "id": "12",
+      "title": "Book Title 12",
+      "author": "Oliver Adams",
+      "cover": "https://picsum.photos/seed/book12/300/450",
+      "publishedDate": "2024/02/20",
+      "isbn": "978-1-4028-9412",
+      "genre": "Mystery",
+      "status": "Available"
+    },
+    {
+      "id": "13",
+      "title": "Book Title 13",
+      "author": "Charlotte Baker",
+      "cover": "https://picsum.photos/seed/book13/300/450",
+      "publishedDate": "2011/04/23",
+      "isbn": "978-1-4028-9413",
+      "genre": "Thriller",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Sara Mohammadi",
+        "returnDate": "2026/03/08"
+      }
+    },
+    {
+      "id": "14",
+      "title": "Book Title 14",
+      "author": "Daniel Hughes",
+      "cover": "https://picsum.photos/seed/book14/300/450",
+      "publishedDate": "2011/08/18",
+      "isbn": "978-1-4028-9414",
+      "genre": "Thriller",
+      "status": "Available"
+    },
+    {
+      "id": "15",
+      "title": "Book Title 15",
+      "author": "Daniel Hughes",
+      "cover": "https://picsum.photos/seed/book15/300/450",
+      "publishedDate": "2012/03/04",
+      "isbn": "978-1-4028-9415",
+      "genre": "Biography",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Hossein Karimi",
+        "returnDate": "2026/02/23"
+      }
+    },
+    {
+      "id": "16",
+      "title": "Book Title 16",
+      "author": "Henry Walker",
+      "cover": "https://picsum.photos/seed/book16/300/450",
+      "publishedDate": "2010/03/13",
+      "isbn": "978-1-4028-9416",
+      "genre": "Fantasy",
+      "status": "Available"
+    },
+    {
+      "id": "17",
+      "title": "Book Title 17",
+      "author": "Mia Collins",
+      "cover": "https://picsum.photos/seed/book17/300/450",
+      "publishedDate": "2013/04/09",
+      "isbn": "978-1-4028-9417",
+      "genre": "Self-Help",
+      "status": "Available"
+    },
+    {
+      "id": "18",
+      "title": "Book Title 18",
+      "author": "Henry Walker",
+      "cover": "https://picsum.photos/seed/book18/300/450",
+      "publishedDate": "2019/07/18",
+      "isbn": "978-1-4028-9418",
+      "genre": "Fantasy",
+      "status": "Available"
+    },
+    {
+      "id": "19",
+      "title": "Book Title 19",
+      "author": "Elena Rossi",
+      "cover": "https://picsum.photos/seed/book19/300/450",
+      "publishedDate": "2014/01/30",
+      "isbn": "978-1-4028-9419",
+      "genre": "Philosophy",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Hossein Karimi",
+        "returnDate": "2026/03/15"
+      }
+    },
+    {
+      "id": "20",
+      "title": "Book Title 20",
+      "author": "Noah Brooks",
+      "cover": "https://picsum.photos/seed/book20/300/450",
+      "publishedDate": "2016/09/24",
+      "isbn": "978-1-4028-9420",
+      "genre": "Mystery",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Sara Mohammadi",
+        "returnDate": "2026/03/13"
+      }
+    },
+    {
+      "id": "21",
+      "title": "Book Title 21",
+      "author": "Henry Walker",
+      "cover": "https://picsum.photos/seed/book21/300/450",
+      "publishedDate": "2011/12/15",
+      "isbn": "978-1-4028-9421",
+      "genre": "Horror",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Sara Mohammadi",
+        "returnDate": "2026/02/25"
+      }
+    },
+    {
+      "id": "22",
+      "title": "Book Title 22",
+      "author": "Clara Evans",
+      "cover": "https://picsum.photos/seed/book22/300/450",
+      "publishedDate": "2023/01/06",
+      "isbn": "978-1-4028-9422",
+      "genre": "Fantasy",
+      "status": "Available"
+    },
+    {
+      "id": "23",
+      "title": "Book Title 23",
+      "author": "Ava Thompson",
+      "cover": "https://picsum.photos/seed/book23/300/450",
+      "publishedDate": "2023/08/07",
+      "isbn": "978-1-4028-9423",
+      "genre": "Science Fiction",
+      "status": "Available"
+    },
+    {
+      "id": "24",
+      "title": "Book Title 24",
+      "author": "Ethan Nelson",
+      "cover": "https://picsum.photos/seed/book24/300/450",
+      "publishedDate": "2021/10/06",
+      "isbn": "978-1-4028-9424",
+      "genre": "Historical",
+      "status": "Available"
+    },
+    {
+      "id": "25",
+      "title": "Book Title 25",
+      "author": "Lucas Hill",
+      "cover": "https://picsum.photos/seed/book25/300/450",
+      "publishedDate": "2024/09/11",
+      "isbn": "978-1-4028-9425",
+      "genre": "Fantasy",
+      "status": "Available"
+    },
+    {
+      "id": "26",
+      "title": "Book Title 26",
+      "author": "Maya Patel",
+      "cover": "https://picsum.photos/seed/book26/300/450",
+      "publishedDate": "2018/03/20",
+      "isbn": "978-1-4028-9426",
+      "genre": "Biography",
+      "status": "Available"
+    },
+    {
+      "id": "27",
+      "title": "Book Title 27",
+      "author": "Jack Turner",
+      "cover": "https://picsum.photos/seed/book27/300/450",
+      "publishedDate": "2012/12/31",
+      "isbn": "978-1-4028-9427",
+      "genre": "Romance",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Sara Mohammadi",
+        "returnDate": "2026/03/13"
+      }
+    },
+    {
+      "id": "28",
+      "title": "Book Title 28",
+      "author": "Isabella Moore",
+      "cover": "https://picsum.photos/seed/book28/300/450",
+      "publishedDate": "2018/06/18",
+      "isbn": "978-1-4028-9428",
+      "genre": "Technology",
+      "status": "Available"
+    },
+    {
+      "id": "29",
+      "title": "Book Title 29",
+      "author": "George Lambert",
+      "cover": "https://picsum.photos/seed/book29/300/450",
+      "publishedDate": "2016/07/29",
+      "isbn": "978-1-4028-9429",
+      "genre": "Thriller",
+      "status": "Available"
+    },
+    {
+      "id": "30",
+      "title": "Book Title 30",
+      "author": "Clara Evans",
+      "cover": "https://picsum.photos/seed/book30/300/450",
+      "publishedDate": "2020/08/05",
+      "isbn": "978-1-4028-9430",
+      "genre": "Crime",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Neda Ahmadi",
+        "returnDate": "2026/03/06"
+      }
+    },
+    {
+      "id": "31",
+      "title": "Book Title 31",
+      "author": "Amelia Scott",
+      "cover": "https://picsum.photos/seed/book31/300/450",
+      "publishedDate": "2018/05/08",
+      "isbn": "978-1-4028-9431",
+      "genre": "Historical",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Neda Ahmadi",
+        "returnDate": "2026/03/02"
+      }
+    },
+    {
+      "id": "32",
+      "title": "Book Title 32",
+      "author": "Lucas Hill",
+      "cover": "https://picsum.photos/seed/book32/300/450",
+      "publishedDate": "2019/10/18",
+      "isbn": "978-1-4028-9432",
+      "genre": "Horror",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Ali Rezaei",
+        "returnDate": "2026/02/24"
+      }
+    },
+    {
+      "id": "33",
+      "title": "Book Title 33",
+      "author": "Liam Carter",
+      "cover": "https://picsum.photos/seed/book33/300/450",
+      "publishedDate": "2019/08/09",
+      "isbn": "978-1-4028-9433",
+      "genre": "Biography",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Neda Ahmadi",
+        "returnDate": "2026/03/05"
+      }
+    },
+    {
+      "id": "34",
+      "title": "Book Title 34",
+      "author": "Maya Patel",
+      "cover": "https://picsum.photos/seed/book34/300/450",
+      "publishedDate": "2011/09/09",
+      "isbn": "978-1-4028-9434",
+      "genre": "Crime",
+      "status": "Borrowed",
+      "borrowInfo": {
+        "borrower": "Fatemeh Hosseini",
+        "returnDate": "2026/03/10"
+      }
+    },
+    {
+      "id": "35",
+      "title": "Book Title 35",
+      "author": "Ava Thompson",
+      "cover": "https://picsum.photos/seed/book35/300/450",
+      "publishedDate": "2017/12/07",
+      "isbn": "978-1-4028-9435",
+      "genre": "Technology",
+      "status": "Available"
+    }
+  ]
+}
