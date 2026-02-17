@@ -1,14 +1,20 @@
-import React from 'react';
+import React, {useState} from 'react';
 import {Outlet} from "react-router";
 import Sidebar from "../commen/Sidebar.jsx";
 import Topbar from "../commen/Topbar.jsx";
 
 function MainLayout() {
+    const [sidebar, setSidebar] = useState('close');
+
+    const toggleSidebar = () => {
+        setSidebar(prev => (prev === 'open' ? 'close' : 'open'));
+    }
+
     return (
         <main className='w-full min-h-screen flex bg-slate-200 dark:bg-slate-900'>
-            <Topbar />
+            <Topbar toggleSidebar={toggleSidebar}/>
 
-            <Sidebar/>
+            <Sidebar sideBarStatus={sidebar} toggleSidebar={toggleSidebar} />
 
             <div className="content flex-1 max-lg:mt-20">
                 <Outlet/>
