@@ -18,7 +18,7 @@ function MainLayout() {
 
             <Sidebar sideBarStatus={sidebar} toggleSidebar={toggleSidebar} />
 
-            <div className="content flex-1 max-lg:mt-20">
+            <div className="content flex-1 max-lg:mt-20 lg:ml-90">
                 <Outlet/>
             </div>
         </main>

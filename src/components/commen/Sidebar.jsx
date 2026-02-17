@@ -15,7 +15,7 @@ function Sidebar({toggleSidebar, sideBarStatus}) {
     return (
         <>
             <aside className={clsx(
-                "fixed lg:sticky z-50 w-90 max-lg:w-64 flex flex-col h-screen bg-white dark:bg-slate-800 border-r border-slate-300 dark:border-slate-700 transition-transform duration-300",
+                "fixed z-50 w-90 max-lg:w-64 flex flex-col h-screen bg-white dark:bg-slate-800 border-r border-slate-300 dark:border-slate-700 transition-transform duration-300",
                 sideBarStatus === "close" && "-translate-x-full lg:translate-x-0"
             )}>
                 <header className="flex items-center gap-4 border-b border-slate-300 dark:border-slate-700 px-8 py-6 max-lg:px-5">
