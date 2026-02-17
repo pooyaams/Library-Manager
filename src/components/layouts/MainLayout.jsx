@@ -1,10 +1,17 @@
 import React from 'react';
 import {Outlet} from "react-router";
+import Sidebar from "../commen/Sidebar.jsx";
 
-function MainLayout(props) {
+
+function MainLayout() {
     return (
-        <main>
-            <Outlet/>
+        <main className='w-full h-full flex'>
+
+            <Sidebar/>
+
+            <div className="content flex-1 bg-slate-900">
+                <Outlet/>
+            </div>
         </main>
     );
 }
