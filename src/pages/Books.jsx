@@ -1,8 +1,15 @@
 import React from 'react';
+import TitleHeader from "../features/TitleHeader/TitleHeader.jsx";
+import Title from "../features/TitleHeader/components/Title.jsx";
 
-function Books(props) {
+function Books() {
     return (
-        <div>Books</div>
+        <div className="p-4 md:p-8">
+
+            <TitleHeader>
+                <Title title={"All Books"} />
+            </TitleHeader>
+        </div>
     );
 }
 

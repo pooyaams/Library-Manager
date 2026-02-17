@@ -12,6 +12,8 @@ function MainLayout() {
 
     return (
         <main className='w-full min-h-screen flex bg-slate-200 dark:bg-slate-900'>
+            <title>Library Manager</title>
+
             <Topbar toggleSidebar={toggleSidebar}/>
 
             <Sidebar sideBarStatus={sidebar} toggleSidebar={toggleSidebar} />
