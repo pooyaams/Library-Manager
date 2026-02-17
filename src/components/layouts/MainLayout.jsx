@@ -9,7 +9,7 @@ function MainLayout() {
 
             <Sidebar/>
 
-            <div className="content flex-1 bg-slate-900">
+            <div className="content flex-1 bg-slate-200 dark:bg-slate-900">
                 <Outlet/>
             </div>
         </main>

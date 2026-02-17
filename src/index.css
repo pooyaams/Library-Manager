@@ -27,3 +27,9 @@
     --font-inter-bold: "inter-bold";
     --font-inter-semibold: "inter-semibold";
 }
+
+@layer base {
+    body {
+        @apply font-inter;
+    }
+}

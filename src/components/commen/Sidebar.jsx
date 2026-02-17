@@ -2,6 +2,7 @@ import React from 'react';
 import {FaBook, FaBookOpen, FaHome, FaPlus, FaRegClock} from "react-icons/fa";
 import {NavLink} from "react-router";
 import clsx from "clsx";
+import ThemeButton from "./ThemeButton.jsx";
 
 function Sidebar() {
     return (
@@ -34,6 +35,9 @@ function Sidebar() {
                     </NavLink>
                 </div>
             </main>
+            <footer className="p-6 border-t border-slate-300 dark:border-slate-700">
+                <ThemeButton withText={true}/>
+            </footer>
         </aside>
     );
 }
