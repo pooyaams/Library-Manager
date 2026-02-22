@@ -1,0 +1,24 @@
+import axios from "axios";
+
+const api = axios.create({
+    baseURL: 'http://localhost:3000',
+    timeout: 8000,
+});
+
+const getBooks = async ({pageParam = 1, queryKey}) => {
+
+    const [_key, filter] = queryKey;
+
+    const page = pageParam ?? filter.page ?? 1;
+
+    const params = {_page: page, _sort: "-createdAt"};
+
+    if (filter?.status) params["status:eq"] = filter.status;
+    if (filter?.genre) params["genre:eq"] = filter.genre;
+
+    const {data} = await api.get(`/books`, {params});
+    return data;
+}
+
+
+export {getBooks};
