@@ -21,8 +21,8 @@ function Dashboard() {
 
             <Overview>
                 <OverviewCard title={"Total Books"} count={totalCount} Icon={FaBook} iconBgColor={"bg-purple-800/20"} iconColor={"text-purple-600"}/>
-                <OverviewCard title={"Currently Borrowed"} count={borrowedCount} Icon={FaClock} iconBgColor={"bg-orange-800/20"} iconColor={"text-orange-600"}/>
-                <OverviewCard title={"Available"} count={availableCount} Icon={FaCheckCircle} iconBgColor={"bg-emerald-800/20"} iconColor={"text-emerald-600"}/>
+                <OverviewCard title={"Currently Borrowed"} count={borrowedCount} Icon={FaClock} iconBgColor={"bg-amber-100 dark:bg-amber-900/30"} iconColor={"text-amber-600 dark:text-amber-400"}/>
+                <OverviewCard title={"Available"} count={availableCount} Icon={FaCheckCircle} iconBgColor={"bg-emerald-100 dark:bg-emerald-900/30"} iconColor={"text-emerald-600 dark:text-emerald-400"}/>
             </Overview>
 
             <RecentBooks/>
