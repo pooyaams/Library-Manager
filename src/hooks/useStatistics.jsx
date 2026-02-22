@@ -1,0 +1,25 @@
+import {useQuery} from "@tanstack/react-query";
+import {getAllBooks} from "../services/api.js";
+
+function UseStatistics() {
+
+    const {data: books, isSuccess} = useQuery({
+        queryKey: ["allBooks"],
+        queryFn: getAllBooks,
+    });
+
+    let totalCount = 0, availableCount = 0, borrowedCount = 0;
+
+    if (isSuccess) {
+        const availableBooks = books.filter(book => book.status === 'Available');
+
+        totalCount = books.length;
+        availableCount = availableBooks.length;
+        borrowedCount = totalCount - availableCount;
+    }
+
+    return {totalCount, availableCount, borrowedCount};
+
+}
+
+export default UseStatistics;

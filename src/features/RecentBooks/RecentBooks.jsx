@@ -10,10 +10,6 @@ function RecentBooks() {
         queryFn: getBooks,
     });
 
-    if (isSuccess) {
-        console.log(books)
-    }
-
     return (
         <section className="flex flex-col bg-white dark:bg-slate-800 rounded-2xl border border-gray-200 dark:border-gray-700 mt-10">
             <header className="text-gray-900 dark:text-white text-xl md:text-2xl font-inter-medium border-b border-gray-200 dark:border-gray-700">
