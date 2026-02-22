@@ -10,6 +10,7 @@ import Search from "../components/commen/Search.jsx";
 import CategorySelect from "../components/commen/CategorySelect.jsx";
 import useDebounce from "../hooks/useDebounce.js";
 import {serviceworker} from "globals";
+import NoBooks from "../components/commen/NoBooks.jsx";
 
 function Books() {
     const [search, setSearch] = useState("");
@@ -40,7 +41,7 @@ function Books() {
 
             <AllBooks>
                 {
-                    isLoading ? "" : data?.pages.map((page) => (
+                    isLoading ? <NoBooks/> : data?.pages.map((page) => (
                         page.data.map((book) => <BookCard key={book.id} book={book} />)
                     ))
                 }

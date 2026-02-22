@@ -2,10 +2,11 @@ import React from 'react';
 import BooksRow from "./components/BooksRow.jsx";
 import {useInfiniteQuery, useQuery} from "@tanstack/react-query";
 import {getBooks} from "../../services/api.js";
+import NoBooks from "../../components/commen/NoBooks.jsx";
 
 function RecentBooks() {
 
-    const {data: books, isSuccess} = useQuery({
+    const {data: books, isLoading} = useQuery({
         queryKey: ["recentBooks"],
         queryFn: getBooks,
     });
@@ -17,7 +18,7 @@ function RecentBooks() {
             </header>
             <main className="divide-y divide-gray-200 dark:divide-gray-700">
                 {
-                    isSuccess && books.data.slice(0, 5).map((book) => <BooksRow key={book.id} book={book} />)
+                    isLoading ? <NoBooks/> : books.data.slice(0, 5).map((book) => <BooksRow key={book.id} book={book} />)
                 }
             </main>
         </section>
