@@ -6,7 +6,7 @@ import {getBooks} from "../../services/api.js";
 function RecentBooks() {
 
     const {data: books, isSuccess} = useQuery({
-        queryKey: ["books"],
+        queryKey: ["recentBooks"],
         queryFn: getBooks,
     });
 
