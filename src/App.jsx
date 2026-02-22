@@ -4,6 +4,7 @@ import {ThemeProvider} from "./context/ThemeContext.jsx";
 import {QueryClient, QueryClientProvider} from "@tanstack/react-query";
 import {getBooks} from "./services/api.js";
 import useStatistics from "./hooks/useStatistics.jsx";
+import {ReactQueryDevtools} from "@tanstack/react-query-devtools";
 
 const client = new QueryClient({
     defaultOptions: {
@@ -19,6 +20,7 @@ function App() {
             <ThemeProvider>
                 <RouterProvider router={router}/>
             </ThemeProvider>
+            <ReactQueryDevtools/>
         </QueryClientProvider>
 
     )

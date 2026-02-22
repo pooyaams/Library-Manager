@@ -36,5 +36,4 @@
     { "id": "59", "title": "The Night Circus", "author": "Erin Morgenstern", "cover": "https://picsum.photos/seed/book59/300/450", "publishedDate": "2024/06/25", "isbn": "978-1-4028-9459", "genre": "Fantasy", "status": "Available", "createdAt": "2024-02-03T15:30:00Z" },
     { "id": "60", "title": "Sapiens", "author": "Yuval Noah Harari", "cover": "https://picsum.photos/seed/book60/300/450", "publishedDate": "2024/09/15", "isbn": "978-1-4028-9460", "genre": "Anthropology", "status": "Available", "createdAt": "2024-02-04T09:00:00Z" }
   ]
-
 }

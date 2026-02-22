@@ -15,6 +15,7 @@ const getBooks = async ({pageParam = 1, queryKey}) => {
 
     if (filter?.status) params["status:eq"] = filter.status;
     if (filter?.genre) params["genre:eq"] = filter.genre;
+    if (filter?.search) params["title:in"] = filter.search;
 
     const {data} = await api.get(`/books`, {params});
     return data;

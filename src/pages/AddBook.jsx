@@ -7,8 +7,13 @@ function AddBook() {
     return (
         <div className="p-4 md:p-8">
             <TitleHeader>
-                <Title title={"Add New Book"} />
-                <Description text={"Fill in the details to add a new book to your library."}/>
+                <div className={"flex flex-col gap-y-2"}>
+                    <Title title={"Add New Book"} />
+                    <Description text={"Fill in the details to add a new book to your library."}/>
+                </div>
+
+                <div></div>
+
             </TitleHeader>
         </div>
     );

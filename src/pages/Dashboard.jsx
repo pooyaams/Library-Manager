@@ -15,8 +15,11 @@ function Dashboard() {
     return (
         <div className="p-4 md:p-8">
             <TitleHeader>
-                <Title title={"Welcome back!"}/>
-                <Description text={"Here`s what`s happening in your library today."}/>
+                <div className={"flex flex-col gap-y-2"}>
+                    <Title title={"Welcome back!"}/>
+                    <Description text={"Here`s what`s happening in your library today."}/>
+                </div>
+
             </TitleHeader>
 
             <Overview>

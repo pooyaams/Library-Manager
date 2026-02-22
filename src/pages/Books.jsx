@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useState} from 'react';
 import TitleHeader from "../features/TitleHeader/TitleHeader.jsx";
 import Title from "../features/TitleHeader/components/Title.jsx";
 import AllBooks from "../features/AllBooks/AllBooks.jsx";
@@ -6,10 +6,18 @@ import BookCard from "../features/AllBooks/components/BookCard.jsx";
 import {useInfiniteQuery} from "@tanstack/react-query";
 import {getBooks} from "../services/api.js";
 import LoadMoreBtn from "../features/AllBooks/components/LoadMoreBtn.jsx";
+import Search from "../components/commen/Search.jsx";
+import CategorySelect from "../components/commen/CategorySelect.jsx";
+import useDebounce from "../hooks/useDebounce.js";
+import {serviceworker} from "globals";
 
 function Books() {
-    const {data, isSuccess, hasNextPage, fetchNextPage, isFetchingNextPage} = useInfiniteQuery({
-        queryKey: ["books"],
+    const [search, setSearch] = useState("");
+    const [category, setCategory] = useState("");
+    const searchValue = useDebounce(search, 500);
+
+    const {data, isLoading, hasNextPage, fetchNextPage, isFetchingNextPage} = useInfiniteQuery({
+        queryKey: ["books", {search: searchValue, genre: category}],
         queryFn: getBooks,
         initialPageParam: 1,
         getNextPageParam: (lastPage) => {
@@ -22,11 +30,17 @@ function Books() {
 
             <TitleHeader>
                 <Title title={"All Books"}/>
+
+                <div className={"max-sm:w-full flex max-sm:flex-col gap-4"}>
+                    <Search searchValue={search} setSearchValue={setSearch}/>
+                    <CategorySelect value={category} onChange={setCategory}/>
+                </div>
+
             </TitleHeader>
 
             <AllBooks>
                 {
-                    isSuccess && data?.pages.map((page) => (
+                    isLoading ? "" : data?.pages.map((page) => (
                         page.data.map((book) => <BookCard key={book.id} book={book} />)
                     ))
                 }

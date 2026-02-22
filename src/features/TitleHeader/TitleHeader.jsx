@@ -2,7 +2,7 @@ import React from 'react';
 
 function TitleHeader({children}) {
     return (
-        <div className="flex flex-col gap-y-2">
+        <div className="flex max-lg:flex-col max-lg:items-start justify-between items-center gap-4">
             {children}
         </div>
     );
