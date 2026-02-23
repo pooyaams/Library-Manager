@@ -33,7 +33,7 @@ function Books() {
                 <Title title={"All Books"}/>
 
                 <div className={"max-sm:w-full flex max-sm:flex-col gap-4"}>
-                    <Search searchValue={search} setSearchValue={setSearch}/>
+                    <Search placeholder={"Search in books..."} searchValue={search} setSearchValue={setSearch}/>
                     <CategorySelect value={category} onChange={setCategory}/>
                 </div>
 
