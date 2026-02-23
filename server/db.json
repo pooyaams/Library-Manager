@@ -492,7 +492,10 @@
       "genre": "Travel",
       "cover": "https://picsum.photos/seed/book60/300/450",
       "createdAt": "2026-02-23T17:12:57.297Z",
-      "status": "Available"
+      "status": "Borrowed",
+      "borrowerInfo": {
+        "client": {}
+      }
     },
     {
       "id": "697b",
@@ -503,7 +506,10 @@
       "genre": "Nature",
       "cover": "https://picsum.photos/seed/book60/300/450",
       "createdAt": "2026-02-23T17:15:52.320Z",
-      "status": "Available"
+      "status": "Borrowed",
+      "borrowerInfo": {
+        "client": {}
+      }
     },
     {
       "id": "483a",
@@ -525,7 +531,10 @@
       "genre": "Biography",
       "cover": "https://picsum.photos/seed/book60/300/450",
       "createdAt": "2026-02-23T17:17:50.915Z",
-      "status": "Available"
+      "status": "Borrowed",
+      "borrowerInfo": {
+        "client": {}
+      }
     },
     {
       "id": "4a29",
@@ -536,7 +545,10 @@
       "genre": "Science",
       "cover": "https://picsum.photos/seed/book60/300/450",
       "createdAt": "2026-02-23T17:18:35.959Z",
-      "status": "Available"
+      "status": "Borrowed",
+      "borrowerInfo": {
+        "client": {}
+      }
     },
     {
       "id": "0650",
@@ -547,7 +559,10 @@
       "genre": "Travel",
       "cover": "https://picsum.photos/seed/book60/300/450",
       "createdAt": "2026-02-23T17:21:29.363Z",
-      "status": "Available"
+      "status": "Borrowed",
+      "borrowerInfo": {
+        "client": {}
+      }
     },
     {
       "id": "41f7",
@@ -558,7 +573,10 @@
       "genre": "Philosophy",
       "cover": "https://picsum.photos/seed/book60/300/450",
       "createdAt": "2026-02-23T17:24:58.762Z",
-      "status": "Available"
+      "status": "Borrowed",
+      "borrowerInfo": {
+        "client": {}
+      }
     }
   ]
 }

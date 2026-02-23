@@ -1,14 +1,49 @@
-import React from 'react';
+import React, {useState} from 'react';
 import {FaTimes} from "react-icons/fa";
 import Badge from "../../components/commen/badge.jsx";
 import BorrowForm from "./components/BorrowForm.jsx";
 import BorrowerInfo from "./components/BorrowerInfo.jsx";
 import BorrowBtn from "./components/BorrowBtn.jsx";
 import ReturnBtn from "./components/ReturnBtn.jsx";
+import {useMutation, useQueryClient} from "@tanstack/react-query";
+import toast from "react-hot-toast";
+import {borrowBook} from "../../services/api.js";
 
 function Modal({data, closeModal}) {
-
     if (!data) return;
+    const [borrowerInfo, setBorrowerInfo] = useState({name: "", dueDate: ""});
+
+    const queryClient = useQueryClient();
+
+    const borrowBookApi = useMutation({
+        mutationFn: borrowBook,
+        onSuccess: () => {
+            queryClient.invalidateQueries({queryKey: ["books"]});
+            queryClient.invalidateQueries({queryKey: ["statistics"]});
+            queryClient.invalidateQueries({queryKey: ["recentBooks"]});
+
+            toast.success("Successfully borrowed.");
+            closeModal();
+        },
+        onError: () => {
+            toast.error("Failed to borrow book.")
+        }
+    });
+
+    const borrowBookHandler = () => {
+        if(borrowerInfo.name !== "" && borrowerInfo.dueDate !== ""){
+            const returnDate = new Date(borrowerInfo.dueDate);
+            const today = new Date();
+
+            if (returnDate.getDate() < today.getDate()) {
+                toast.error("return date can not be in the past.");
+            }else{
+                borrowBookApi.mutate(data.id, borrowerInfo);
+            }
+        }else{
+            toast.error("Please fill all fields.");
+        }
+    }
 
     return (
         <div id="book-modal" className="fixed inset-0 z-50">
@@ -46,7 +81,7 @@ function Modal({data, closeModal}) {
                         </div>
 
                         {
-                            data.status === "Available" ? <BorrowForm/> : <BorrowerInfo info={data.borrowerDetails}/>
+                            data.status === "Available" ? <BorrowForm borrowerInfo={borrowerInfo} setBorrowerInfo={setBorrowerInfo}/> : <BorrowerInfo info={data.borrowerDetails}/>
                         }
 
                     </div>
@@ -54,7 +89,7 @@ function Modal({data, closeModal}) {
                 </div>
                 <div id="modal-actions" className="p-6 border-t border-slate-200 dark:border-slate-700 flex gap-3">
                     {
-                        data.status === "Available" ? <BorrowBtn/> : <ReturnBtn/>
+                        data.status === "Available" ? <BorrowBtn onClick={borrowBookHandler}/> : <ReturnBtn/>
                     }
                     <button onClick=""
                             className="cursor-pointer px-4 py-2.5 border border-red-200 dark:border-red-800 text-red-600 dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-900/20 font-medium rounded-xl transition-colors">Delete
