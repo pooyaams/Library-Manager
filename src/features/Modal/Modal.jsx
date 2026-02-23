@@ -1,26 +1,27 @@
-import React, {useState} from 'react';
-import {FaTimes} from "react-icons/fa";
+import React, { useState } from 'react';
+import { FaTimes } from "react-icons/fa";
 import Badge from "../../components/commen/badge.jsx";
 import BorrowForm from "./components/BorrowForm.jsx";
 import BorrowerInfo from "./components/BorrowerInfo.jsx";
 import BorrowBtn from "./components/BorrowBtn.jsx";
 import ReturnBtn from "./components/ReturnBtn.jsx";
-import {useMutation, useQueryClient} from "@tanstack/react-query";
+import { useMutation, useQueryClient } from "@tanstack/react-query";
 import toast from "react-hot-toast";
-import {borrowBook} from "../../services/api.js";
+import { borrowBook, returnBook } from "../../services/api.js";
 
-function Modal({data, closeModal}) {
+function Modal({ data, closeModal }) {
     if (!data) return;
-    const [borrowerInfo, setBorrowerInfo] = useState({name: "", dueDate: ""});
+    const [borrowerInfo, setBorrowerInfo] = useState({ name: "", dueDate: "" });
 
     const queryClient = useQueryClient();
 
     const borrowBookApi = useMutation({
         mutationFn: borrowBook,
         onSuccess: () => {
-            queryClient.invalidateQueries({queryKey: ["books"]});
-            queryClient.invalidateQueries({queryKey: ["statistics"]});
-            queryClient.invalidateQueries({queryKey: ["recentBooks"]});
+            queryClient.invalidateQueries({ queryKey: ["books"] });
+            queryClient.invalidateQueries({ queryKey: ["statistics"] });
+            queryClient.invalidateQueries({ queryKey: ["recentBooks"] });
+            queryClient.invalidateQueries({ queryKey: ["books", { search: "", status: "Borrowed" }] });
 
             toast.success("Successfully borrowed.");
             closeModal();
@@ -30,17 +31,34 @@ function Modal({data, closeModal}) {
         }
     });
 
+    const returnBookApi = useMutation({
+        mutationFn: returnBook,
+        onSuccess: () => {
+            queryClient.invalidateQueries({ queryKey: ["books"] });
+            queryClient.invalidateQueries({ queryKey: ["statistics"] });
+            queryClient.invalidateQueries({ queryKey: ["recentBooks"] });
+            queryClient.invalidateQueries({ queryKey: ["books", { search: "", status: "Borrowed" }] });
+
+
+            toast.success("book successfully returned.");
+            closeModal();
+        },
+        onError: () => {
+            toast.error("Failed to return book.")
+        }
+    });
+
     const borrowBookHandler = () => {
-        if(borrowerInfo.name !== "" && borrowerInfo.dueDate !== ""){
+        if (borrowerInfo.name !== "" && borrowerInfo.dueDate !== "") {
             const returnDate = new Date(borrowerInfo.dueDate);
             const today = new Date();
 
             if (returnDate.getDate() < today.getDate()) {
                 toast.error("return date can not be in the past.");
-            }else{
+            } else {
                 borrowBookApi.mutate(data.id, borrowerInfo);
             }
-        }else{
+        } else {
             toast.error("Please fill all fields.");
         }
     }
@@ -53,18 +71,18 @@ function Modal({data, closeModal}) {
                 <div className="p-6 border-b border-slate-200 dark:border-slate-700 flex items-center justify-between">
                     <h3 className="text-xl font-bold text-slate-800 dark:text-white">Book Details</h3>
                     <button onClick={closeModal} id="close-modal" className="p-2 hover:bg-slate-100 dark:hover:bg-slate-700 rounded-lg">
-                        <FaTimes className={"text-slate-800 dark:text-white"}/>
+                        <FaTimes className={"text-slate-800 dark:text-white"} />
                     </button>
                 </div>
                 <div id="modal-content" className="p-6 overflow-auto flex-1">
                     <div className="flex gap-4 mb-6">
-                        <img src={data.cover} alt={data.title} className="w-20 h-28 rounded-xl flex items-center justify-center text-white text-3xl font-bold shrink-0"/>
+                        <img src={data.cover} alt={data.title} className="w-20 h-28 rounded-xl flex items-center justify-center text-white text-3xl font-bold shrink-0" />
 
                         <div>
                             <h3 className="text-xl font-bold text-slate-800 dark:text-white mb-1">{data.title}</h3>
                             <p className="text-slate-500 dark:text-slate-400">{data.author}</p>
                             <div className="inline-block mt-2">
-                                <Badge type={data.status}/>
+                                <Badge type={data.status} />
                             </div>
                         </div>
                     </div>
@@ -81,7 +99,7 @@ function Modal({data, closeModal}) {
                         </div>
 
                         {
-                            data.status === "Available" ? <BorrowForm borrowerInfo={borrowerInfo} setBorrowerInfo={setBorrowerInfo}/> : <BorrowerInfo info={data.borrowerDetails}/>
+                            data.status === "Available" ? <BorrowForm borrowerInfo={borrowerInfo} setBorrowerInfo={setBorrowerInfo} /> : <BorrowerInfo info={data.borrowerDetails} />
                         }
 
                     </div>
@@ -89,10 +107,10 @@ function Modal({data, closeModal}) {
                 </div>
                 <div id="modal-actions" className="p-6 border-t border-slate-200 dark:border-slate-700 flex gap-3">
                     {
-                        data.status === "Available" ? <BorrowBtn onClick={borrowBookHandler}/> : <ReturnBtn/>
+                        data.status === "Available" ? <BorrowBtn onClick={borrowBookHandler} /> : <ReturnBtn onClick={() => returnBookApi.mutate(data.id)} />
                     }
                     <button onClick=""
-                            className="cursor-pointer px-4 py-2.5 border border-red-200 dark:border-red-800 text-red-600 dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-900/20 font-medium rounded-xl transition-colors">Delete
+                        className="cursor-pointer px-4 py-2.5 border border-red-200 dark:border-red-800 text-red-600 dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-900/20 font-medium rounded-xl transition-colors">Delete
                     </button>
                 </div>
             </div>

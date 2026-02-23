@@ -39,4 +39,8 @@ const borrowBook = async (id, borrowerInfo) => {
     return await api.patch(`/books/${id}`, bookNewInfo);
 }
 
-export {getBooks, getAllBooks, createBook, borrowBook};
+const returnBook = async (id) => {
+        return await api.patch(`/books/${id}`, {status: "Available", borrowerDetails: {}});
+} 
+
+export {getBooks, getAllBooks, createBook, borrowBook, returnBook};
