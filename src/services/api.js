@@ -30,13 +30,16 @@ const createBook = async (book) => {
     return await api.post("/books", book);
 }
 
-const borrowBook = async (id, borrowerInfo) => {
+const borrowBook = async (data) => {
     const bookNewInfo = {
-        borrowerInfo,
+        borrowerDetails: data.borrowerInfo,
         status: "Borrowed"
     }
 
-    return await api.patch(`/books/${id}`, bookNewInfo);
+    console.log(bookNewInfo);
+    
+
+    return await api.patch(`/books/${data.id}`, bookNewInfo);
 }
 
 const returnBook = async (id) => {

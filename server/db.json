@@ -366,11 +366,8 @@
       "publishedDate": "2024/07/30",
       "isbn": "978-1-4028-9456",
       "genre": "Science",
-      "status": "Borrowed",
-      "borrowerDetails": {
-        "name": "Hamed Moradi",
-        "returnDate": "2024-09-10"
-      },
+      "status": "Available",
+      "borrowerDetails": {},
       "createdAt": "2024-01-31T16:00:00Z"
     },
     {
@@ -383,8 +380,9 @@
       "genre": "Fantasy",
       "status": "Borrowed",
       "createdAt": "2024-02-01T10:45:00Z",
-      "borrowerInfo": {
-        "client": {}
+      "borrowerDetails": {
+        "name": "sara",
+        "returnDate": "2026-05-30"
       }
     },
     {
@@ -396,7 +394,8 @@
       "isbn": "978-1-4028-9458",
       "genre": "Self-Help",
       "status": "Available",
-      "createdAt": "2024-02-02T12:00:00Z"
+      "createdAt": "2024-02-02T12:00:00Z",
+      "borrowerDetails": {}
     },
     {
       "id": "59",
@@ -406,8 +405,12 @@
       "publishedDate": "2024/06/25",
       "isbn": "978-1-4028-9459",
       "genre": "Fantasy",
-      "status": "Available",
-      "createdAt": "2024-02-03T15:30:00Z"
+      "status": "Borrowed",
+      "createdAt": "2024-02-03T15:30:00Z",
+      "borrowerDetails": {
+        "name": "pooya",
+        "returnDate": "2026-03-14"
+      }
     },
     {
       "id": "60",
@@ -417,11 +420,9 @@
       "publishedDate": "2024/09/15",
       "isbn": "978-1-4028-9460",
       "genre": "Anthropology",
-      "status": "Borrowed",
+      "status": "Available",
       "createdAt": "2024-02-04T09:00:00Z",
-      "borrowerInfo": {
-        "client": {}
-      }
+      "borrowerDetails": {}
     }
   ]
 }

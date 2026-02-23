@@ -8,11 +8,11 @@ function BorrowerInfo({info}) {
             <div className="grid grid-cols-2 gap-4">
                 <div>
                     <p className="text-sm text-slate-500 dark:text-slate-400">Borrower</p>
-                    <p className="font-medium text-slate-700 dark:text-slate-300">asgar</p>
+                    <p className="font-medium text-slate-700 dark:text-slate-300">{info.name}</p>
                 </div>
                 <div>
                     <p className="text-sm text-slate-500 dark:text-slate-400">Due Date</p>
-                    <p className="font-medium text-slate-700 dark:text-slate-300">2/12/2026</p>
+                    <p className="font-medium text-slate-700 dark:text-slate-300">{info.returnDate}</p>
                 </div>
             </div>
         </div>

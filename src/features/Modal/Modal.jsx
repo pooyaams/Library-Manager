@@ -11,7 +11,7 @@ import { borrowBook, deleteBook, returnBook } from "../../services/api.js";
 
 function Modal({ data, closeModal }) {
     if (!data) return;
-    const [borrowerInfo, setBorrowerInfo] = useState({ name: "", dueDate: "" });
+    const [borrowerInfo, setBorrowerInfo] = useState({ name: "", returnDate: "" });
 
     const queryClient = useQueryClient();
 
@@ -69,11 +69,11 @@ function Modal({ data, closeModal }) {
         if (borrowerInfo.name !== "" && borrowerInfo.dueDate !== "") {
             const returnDate = new Date(borrowerInfo.dueDate);
             const today = new Date();
-
+            
             if (returnDate.getDate() < today.getDate()) {
                 toast.error("return date can not be in the past.");
             } else {
-                borrowBookApi.mutate(data.id, borrowerInfo);
+                borrowBookApi.mutate({id: data.id, borrowerInfo});
             }
         } else {
             toast.error("Please fill all fields.");

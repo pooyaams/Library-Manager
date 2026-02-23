@@ -16,7 +16,7 @@ function BorrowForm({borrowerInfo, setBorrowerInfo}) {
             <div className="space-y-3">
                 <input value={borrowerInfo.name} onInput={(e) => dispatch("name", e.target.value)} type="text" id="borrower-name" placeholder="Borrower's name"
                        className="w-full px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 text-slate-800 dark:text-white placeholder-slate-400 focus:ring-2 focus:ring-indigo-500 focus:border-transparent"/>
-                <input value={borrowerInfo.dueDate} onInput={(e) => dispatch("dueDate", e.target.value)} type="date" id="due-date"
+                <input value={borrowerInfo.dueDate} onInput={(e) => dispatch("returnDate", e.target.value)} type="date" id="due-date"
                        className="w-full px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 text-slate-800 dark:text-white focus:ring-2 focus:ring-indigo-500 focus:border-transparent"/>
             </div>
         </div>
