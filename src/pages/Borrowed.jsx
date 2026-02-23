@@ -11,6 +11,8 @@ import LoadMoreBtn from "../features/AllBooks/components/LoadMoreBtn.jsx";
 import NoBorrowedBook from "../features/BorrowedBooks/components/NoBorrowedBook.jsx";
 import BookCard from "../features/AllBooks/components/BookCard.jsx";
 import BorrowedBooksCard from "../features/BorrowedBooks/components/BorrowedBooksCard.jsx";
+import Modal from "../features/Modal/Modal.jsx";
+import useModal from "../hooks/useModal.js";
 
 function Borrowed() {
     const [search, setSearch] = useState("");
@@ -25,6 +27,8 @@ function Borrowed() {
         }
     });
 
+    const {data: modalData, openModal, closeModal} = useModal();
+
     return (
         <div className="p-4 md:p-8">
             <TitleHeader>
@@ -36,12 +40,14 @@ function Borrowed() {
             <BorrowedBooks>
                 {
                     isLoading ? "" : data.pages[0].data.length ? data?.pages.map((page) => (
-                        page.data.map((book) => <BorrowedBooksCard key={book.id} book={book} />)
+                        page.data.map((book) => <BorrowedBooksCard key={book.id} book={book} onclick={() => openModal(book)}/>)
                     )) : <NoBorrowedBook/>
                 }
             </BorrowedBooks>
 
             {hasNextPage && <LoadMoreBtn isLoading={isFetchingNextPage} onClick={fetchNextPage}/>}
+
+            <Modal data={modalData} closeModal={closeModal}/>
         </div>
     );
 }

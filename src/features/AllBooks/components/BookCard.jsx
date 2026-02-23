@@ -1,9 +1,9 @@
 import React from 'react';
 import Badge from "../../../components/commen/badge.jsx";
 
-function BookCard({book}) {
+function BookCard({book, onclick}) {
     return (
-        <div className={"flex flex-col hover:-translate-y-2 transition duration-200 delay-75 rounded-2xl border border-gray-200 dark:border-gray-700 cursor-pointer"}>
+        <div onClick={onclick} className={"flex flex-col hover:-translate-y-2 transition duration-200 delay-75 rounded-2xl border border-gray-200 dark:border-gray-700 cursor-pointer"}>
             <div>
                 <img src={book.cover} alt="" className={"w-full md:h-60 aspect-square bg-cover overflow-hidden rounded-t-2xl"}/>
             </div>

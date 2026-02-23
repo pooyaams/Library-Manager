@@ -11,6 +11,8 @@ import CategorySelect from "../components/commen/CategorySelect.jsx";
 import useDebounce from "../hooks/useDebounce.js";
 import {serviceworker} from "globals";
 import NoBooks from "../components/commen/NoBooks.jsx";
+import Modal from "../features/Modal/Modal.jsx";
+import useModal from "../hooks/useModal.js";
 
 function Books() {
     const [search, setSearch] = useState("");
@@ -25,6 +27,8 @@ function Books() {
             return lastPage.next;
         }
     });
+
+    const {data: modalData, openModal, closeModal} = useModal();
 
     return (
         <div className="p-4 md:p-8">
@@ -42,12 +46,14 @@ function Books() {
             <AllBooks>
                 {
                     isLoading ? <NoBooks/> : data?.pages.map((page) => (
-                        page.data.map((book) => <BookCard key={book.id} book={book} />)
+                        page.data.map((book) => <BookCard key={book.id} book={book} onclick={() => openModal(book)}/>)
                     ))
                 }
             </AllBooks>
 
             {hasNextPage && <LoadMoreBtn onClick={fetchNextPage} isLoading={isFetchingNextPage}/>}
+
+            <Modal data={modalData} closeModal={closeModal}/>
         </div>
     );
 }

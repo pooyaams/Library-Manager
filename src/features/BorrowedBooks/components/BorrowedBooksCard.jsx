@@ -1,8 +1,9 @@
 import React from 'react';
 
-function BorrowedBooksCard({book}) {
+function BorrowedBooksCard({book, onclick}) {
     return (
         <div
+            onClick={onclick}
             className="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-4 lg:p-6 cursor-pointer hover:shadow-md transition-shadow">
             <div className="flex flex-col sm:flex-row gap-4">
                 <img src={book.cover} alt={book.title} className={"w-16 h-20 rounded-lg flex items-center justify-center text-white text-2xl font-bold shrink-0"}/>
