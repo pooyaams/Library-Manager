@@ -5,6 +5,7 @@ import {QueryClient, QueryClientProvider} from "@tanstack/react-query";
 import {getBooks} from "./services/api.js";
 import useStatistics from "./hooks/useStatistics.jsx";
 import {ReactQueryDevtools} from "@tanstack/react-query-devtools";
+import {Toaster} from "react-hot-toast";
 
 const client = new QueryClient({
     defaultOptions: {
@@ -19,6 +20,10 @@ function App() {
         <QueryClientProvider client={client}>
             <ThemeProvider>
                 <RouterProvider router={router}/>
+                <Toaster
+                    position="top-center"
+                    reverseOrder={false}
+                />
             </ThemeProvider>
             <ReactQueryDevtools/>
         </QueryClientProvider>

@@ -4,7 +4,7 @@ import {getAllBooks} from "../services/api.js";
 function UseStatistics() {
 
     const {data: books, isSuccess} = useQuery({
-        queryKey: ["allBooks"],
+        queryKey: ["statistics"],
         queryFn: getAllBooks,
     });
 

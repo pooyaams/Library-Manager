@@ -22,8 +22,12 @@ const getBooks = async ({pageParam = 1, queryKey}) => {
 }
 
 const getAllBooks = async () => {
-    const { data } = await api.get(`/books`);
+    const {data} = await api.get(`/books`);
     return data;
 }
 
-export {getBooks, getAllBooks};
+const createBook = async (book) => {
+    return await api.post("/books", book);
+}
+
+export {getBooks, getAllBooks, createBook};

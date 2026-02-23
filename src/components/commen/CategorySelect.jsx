@@ -3,7 +3,7 @@ import React from 'react';
 function CategorySelect({value, onChange, register}) {
     return (
         <div>
-            <select value={value} onChange={(e) => onChange(e.target.value)} {...register} className={"w-full px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-white focus:ring-2 focus:ring-indigo-500 focus:border-transparent"}>
+            <select value={value} onChange={(e) => onChange(e.target.value)} {...register} className={"w-full px-4 py-3.5 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-800 text-slate-800 dark:text-white focus:ring-2 focus:ring-indigo-500 focus:border-transparent"}>
                 <option value={""}>All Categories</option>
                 <option value="Mystery">Mystery</option>
                 <option value="Sci-Fi">Sci-Fi</option>
