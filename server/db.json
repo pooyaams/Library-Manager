@@ -381,8 +381,11 @@
       "publishedDate": "2024/03/10",
       "isbn": "978-1-4028-9457",
       "genre": "Fantasy",
-      "status": "Available",
-      "createdAt": "2024-02-01T10:45:00Z"
+      "status": "Borrowed",
+      "createdAt": "2024-02-01T10:45:00Z",
+      "borrowerInfo": {
+        "client": {}
+      }
     },
     {
       "id": "58",
@@ -414,180 +417,11 @@
       "publishedDate": "2024/09/15",
       "isbn": "978-1-4028-9460",
       "genre": "Anthropology",
-      "status": "Available",
-      "createdAt": "2024-02-04T09:00:00Z"
-    },
-    {
-      "id": "d909",
-      "title": "test 1",
-      "author": "pooya",
-      "publishDate": "2026-02-04",
-      "isbn": "978-0000000",
-      "genre": "Self-Help",
-      "cover": "https://picsum.photos/seed/book60/300/450",
-      "createdAt": "2026-02-23T16:25:41.292Z",
-      "status": "Available"
-    },
-    {
-      "id": "5da6",
-      "title": "test 2",
-      "author": "pooya",
-      "publishDate": "2026-02-01",
-      "isbn": "978-0000000",
-      "genre": "Fiction",
-      "cover": "https://picsum.photos/seed/book60/300/450",
-      "createdAt": "2026-02-23T16:31:18.885Z",
-      "status": "Available"
-    },
-    {
-      "id": "b1e1",
-      "title": "test 3",
-      "author": "pooya",
-      "publishDate": "2026-02-03",
-      "isbn": "978-0000000",
-      "genre": "Thriller",
-      "cover": "https://picsum.photos/seed/book60/300/450",
-      "createdAt": "2026-02-23T16:41:48.975Z",
-      "status": "Available"
-    },
-    {
-      "id": "c136",
-      "title": "test 4",
-      "author": "pooya",
-      "publishDate": "2026-02-05",
-      "isbn": "978-0000000",
-      "genre": "Historical Fiction",
-      "cover": "https://picsum.photos/seed/book60/300/450",
-      "createdAt": "2026-02-23T16:44:09.175Z",
-      "status": "Available"
-    },
-    {
-      "id": "e119",
-      "title": "test 5",
-      "author": "pooya",
-      "publishDate": "2026-02-07",
-      "isbn": "978-0000000",
-      "genre": "Technology",
-      "cover": "https://picsum.photos/seed/book60/300/450",
-      "createdAt": "2026-02-23T16:44:46.350Z",
-      "status": "Available"
-    },
-    {
-      "id": "bd87",
-      "title": "test 6",
-      "author": "pooya",
-      "publishDate": "2026-02-06",
-      "isbn": "978-0000000",
-      "genre": "Philosophy",
-      "cover": "https://picsum.photos/seed/book60/300/450",
-      "createdAt": "2026-02-23T16:45:19.424Z",
       "status": "Borrowed",
+      "createdAt": "2024-02-04T09:00:00Z",
       "borrowerInfo": {
         "client": {}
       }
-    },
-    {
-      "id": "5b19",
-      "title": "test 7",
-      "author": "pooya",
-      "publishDate": "2026-02-07",
-      "isbn": "978-0000000",
-      "genre": "Travel",
-      "cover": "https://picsum.photos/seed/book60/300/450",
-      "createdAt": "2026-02-23T17:12:57.297Z",
-      "status": "Borrowed",
-      "borrowerInfo": {
-        "client": {}
-      }
-    },
-    {
-      "id": "697b",
-      "title": "test 8",
-      "author": "pooya",
-      "publishDate": "2026-02-08",
-      "isbn": "978-0000000",
-      "genre": "Nature",
-      "cover": "https://picsum.photos/seed/book60/300/450",
-      "createdAt": "2026-02-23T17:15:52.320Z",
-      "status": "Borrowed",
-      "borrowerInfo": {
-        "client": {}
-      }
-    },
-    {
-      "id": "483a",
-      "title": "test 9",
-      "author": "pooya",
-      "publishDate": "2026-02-09",
-      "isbn": "978-0000000",
-      "genre": "Non-Fiction",
-      "cover": "https://picsum.photos/seed/book60/300/450",
-      "createdAt": "2026-02-23T17:17:11.503Z",
-      "status": "Available",
-      "borrowerInfo": {
-        "client": {}
-      },
-      "borrowerDetails": {}
-    },
-    {
-      "id": "cf39",
-      "title": "test 10",
-      "author": "pooya",
-      "publishDate": "2026-02-16",
-      "isbn": "978-0000000",
-      "genre": "Biography",
-      "cover": "https://picsum.photos/seed/book60/300/450",
-      "createdAt": "2026-02-23T17:17:50.915Z",
-      "status": "Available",
-      "borrowerInfo": {
-        "client": {}
-      },
-      "borrowerDetails": {}
-    },
-    {
-      "id": "4a29",
-      "title": "test 11",
-      "author": "pooya",
-      "publishDate": "2026-02-11",
-      "isbn": "978-0000000",
-      "genre": "Science",
-      "cover": "https://picsum.photos/seed/book60/300/450",
-      "createdAt": "2026-02-23T17:18:35.959Z",
-      "status": "Available",
-      "borrowerInfo": {
-        "client": {}
-      },
-      "borrowerDetails": {}
-    },
-    {
-      "id": "0650",
-      "title": "test 12",
-      "author": "pooya",
-      "publishDate": "2026-02-12",
-      "isbn": "978-0000000",
-      "genre": "Travel",
-      "cover": "https://picsum.photos/seed/book60/300/450",
-      "createdAt": "2026-02-23T17:21:29.363Z",
-      "status": "Available",
-      "borrowerInfo": {
-        "client": {}
-      },
-      "borrowerDetails": {}
-    },
-    {
-      "id": "41f7",
-      "title": "test 13",
-      "author": "pooya",
-      "publishDate": "2026-02-13",
-      "isbn": "978-0000000",
-      "genre": "Philosophy",
-      "cover": "https://picsum.photos/seed/book60/300/450",
-      "createdAt": "2026-02-23T17:24:58.762Z",
-      "status": "Available",
-      "borrowerInfo": {
-        "client": {}
-      },
-      "borrowerDetails": {}
     }
   ]
 }
