@@ -2,6 +2,7 @@ import React, {useState} from 'react';
 import {Outlet} from "react-router";
 import Sidebar from "../commen/Sidebar.jsx";
 import Topbar from "../commen/Topbar.jsx";
+import ScrollToTop from "../commen/ScrollToTop.jsx";
 
 function MainLayout() {
     const [sidebar, setSidebar] = useState('close');
@@ -13,6 +14,8 @@ function MainLayout() {
     return (
         <main className='w-full min-h-screen flex bg-slate-200 dark:bg-slate-900'>
             <title>Library Manager</title>
+
+            <ScrollToTop/>
 
             <Topbar toggleSidebar={toggleSidebar}/>
 
