@@ -9,7 +9,8 @@
       "isbn": "978-1-4028-9426",
       "genre": "Mystery",
       "status": "Available",
-      "createdAt": "2024-01-02T09:00:00Z"
+      "createdAt": "2024-01-02T09:00:00Z",
+      "borrowerDetails": {}
     },
     {
       "id": "27",

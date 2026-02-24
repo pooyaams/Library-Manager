@@ -1,7 +1,6 @@
 import React, {useState} from 'react';
 import TitleHeader from "../features/TitleHeader/TitleHeader.jsx";
 import Title from "../features/TitleHeader/components/Title.jsx";
-import CategorySelect from "../components/commen/CategorySelect.jsx";
 import Search from "../components/commen/Search.jsx";
 import BorrowedBooks from "../features/BorrowedBooks/BorrowedBooks.jsx";
 import useDebounce from "../hooks/useDebounce.js";
@@ -9,10 +8,10 @@ import {useInfiniteQuery} from "@tanstack/react-query";
 import {getBooks} from "../services/api.js";
 import LoadMoreBtn from "../features/AllBooks/components/LoadMoreBtn.jsx";
 import NoBorrowedBook from "../features/BorrowedBooks/components/NoBorrowedBook.jsx";
-import BookCard from "../features/AllBooks/components/BookCard.jsx";
 import BorrowedBooksCard from "../features/BorrowedBooks/components/BorrowedBooksCard.jsx";
 import Modal from "../features/Modal/Modal.jsx";
 import useModal from "../hooks/useModal.js";
+import BorrowedBooksSkeletonLoader from "../features/BorrowedBooks/components/BorrowedBooksSkeletonLoader.jsx";
 
 function Borrowed() {
     const [search, setSearch] = useState("");
@@ -39,7 +38,7 @@ function Borrowed() {
 
             <BorrowedBooks>
                 {
-                    isLoading ? "" : data.pages[0].data.length ? data?.pages.map((page) => (
+                    isLoading ? <BorrowedBooksSkeletonLoader/> : data.pages[0].data.length ? data?.pages.map((page) => (
                         page.data.map((book) => <BorrowedBooksCard key={book.id} book={book} onclick={() => openModal(book)}/>)
                     )) : <NoBorrowedBook/>
                 }
