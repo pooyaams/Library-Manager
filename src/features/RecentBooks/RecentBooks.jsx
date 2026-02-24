@@ -5,6 +5,8 @@ import {getBooks} from "../../services/api.js";
 import NoBooks from "../../components/commen/NoBooks.jsx";
 import useModal from "../../hooks/useModal.js";
 import Modal from "../Modal/Modal.jsx";
+import RecentBooksRowSkeleton from "./components/RecentBooksRowSkeleton.jsx";
+import LoadingRecentBooks from "./components/LoadingRecentBooks.jsx";
 
 function RecentBooks() {
 
@@ -23,7 +25,7 @@ function RecentBooks() {
                 </header>
                 <main className="divide-y divide-gray-200 dark:divide-gray-700">
                     {
-                        isLoading ? <NoBooks/> : books.data.slice(0, 5).map((book) => <BooksRow key={book.id} book={book} onClick={() => openModal(book)}/>)
+                        isLoading ? <LoadingRecentBooks/> : (!books.data.length ? <NoBooks/> : books.data.slice(0, 5).map((book) => <BooksRow key={book.id} book={book} onClick={() => openModal(book)}/>))
                     }
                 </main>
             </section>
