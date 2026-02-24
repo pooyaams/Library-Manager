@@ -1,4 +1,5 @@
 import React from 'react';
+import BookCardSkeleton from "./components/BookCardSkeleton.jsx";
 
 function AllBooks({children}) {
     return (

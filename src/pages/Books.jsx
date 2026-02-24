@@ -13,6 +13,7 @@ import {serviceworker} from "globals";
 import NoBooks from "../components/commen/NoBooks.jsx";
 import Modal from "../features/Modal/Modal.jsx";
 import useModal from "../hooks/useModal.js";
+import AllBooksSkeletonLoader from "../features/AllBooks/components/AllBooksSkeletonLoader.jsx";
 
 function Books() {
     const [search, setSearch] = useState("");
@@ -45,9 +46,9 @@ function Books() {
 
             <AllBooks>
                 {
-                    isLoading ? <NoBooks/> : data?.pages.map((page) => (
+                    isLoading ? <AllBooksSkeletonLoader/>: (!data?.pages[0].data.length ? <NoBooks/> : data?.pages.map((page) => (
                         page.data.map((book) => <BookCard key={book.id} book={book} onclick={() => openModal(book)}/>)
-                    ))
+                    )))
                 }
             </AllBooks>
 
