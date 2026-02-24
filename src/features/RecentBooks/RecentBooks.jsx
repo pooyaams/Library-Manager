@@ -25,7 +25,7 @@ function RecentBooks() {
                 </header>
                 <main className="divide-y divide-gray-200 dark:divide-gray-700">
                     {
-                        isLoading ? <LoadingRecentBooks/> : (!books.data.length ? <NoBooks/> : books.data.slice(0, 5).map((book) => <BooksRow key={book.id} book={book} onClick={() => openModal(book)}/>))
+                        isLoading ? <LoadingRecentBooks/> : (!books?.data.length ? <NoBooks/> : books?.data.slice(0, 5).map((book) => <BooksRow key={book.id} book={book} onClick={() => openModal(book)}/>))
                     }
                 </main>
             </section>

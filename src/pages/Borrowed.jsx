@@ -38,7 +38,7 @@ function Borrowed() {
 
             <BorrowedBooks>
                 {
-                    isLoading ? <BorrowedBooksSkeletonLoader/> : data.pages[0].data.length ? data?.pages.map((page) => (
+                    isLoading ? <BorrowedBooksSkeletonLoader/> : data?.pages[0].data.length ? data?.pages.map((page) => (
                         page.data.map((book) => <BorrowedBooksCard key={book.id} book={book} onclick={() => openModal(book)}/>)
                     )) : <NoBorrowedBook/>
                 }
