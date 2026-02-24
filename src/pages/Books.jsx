@@ -9,7 +9,6 @@ import LoadMoreBtn from "../features/AllBooks/components/LoadMoreBtn.jsx";
 import Search from "../components/commen/Search.jsx";
 import CategorySelect from "../components/commen/CategorySelect.jsx";
 import useDebounce from "../hooks/useDebounce.js";
-import {serviceworker} from "globals";
 import NoBooks from "../components/commen/NoBooks.jsx";
 import Modal from "../features/Modal/Modal.jsx";
 import useModal from "../hooks/useModal.js";
