@@ -8,7 +8,7 @@ function UseStatistics() {
         queryFn: getAllBooks,
     });
 
-    let totalCount = 0, availableCount = 0, borrowedCount = 0;
+    let totalCount = -1, availableCount = -1, borrowedCount = -1;
 
     if (isSuccess) {
         const availableBooks = books.filter(book => book.status === 'Available');

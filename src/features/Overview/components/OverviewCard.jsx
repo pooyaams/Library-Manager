@@ -15,7 +15,7 @@ function OverviewCard({title, count, Icon, iconBgColor, iconColor}) {
             <h4 className="text-gray-700 dark:text-gray-400 text-md">{title}</h4>
             <SkeletonTheme baseColor={theme === "light" ? "rgb(203 213 225)" : "rgb(51 65 85)"} highlightColor={theme === "light" ? "rgb(241 245 249)" : "rgb(71 85 105)"}>
                 {
-                    count === 0 ? <Skeleton className={"!w-20 !h-5 rounded-lg"}/> :
+                    count === -1 ? <Skeleton className={"!w-20 !h-5 rounded-lg"}/> :
                         <span className="font-bold text-2xl md:text-3xl text-gray-900 dark:text-white">{count}</span>
                 }
             </SkeletonTheme>
