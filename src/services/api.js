@@ -10,8 +10,9 @@ const getBooks = async ({pageParam = 1, queryKey}) => {
     const [_key, filter] = queryKey;
 
     const page = pageParam ?? filter.page ?? 1;
+    const sort = filter?.sort ?? "-createdAt"
 
-    const params = {_page: page, _sort: "-createdAt", _per_page: 8};
+    const params = {_page: page, _sort: sort, _per_page: 8};
 
     if (filter?.status) params["status:eq"] = filter.status;
     if (filter?.genre) params["genre:eq"] = filter.genre;

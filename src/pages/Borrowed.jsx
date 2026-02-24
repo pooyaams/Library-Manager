@@ -18,7 +18,7 @@ function Borrowed() {
     const searchValue = useDebounce(search, 500);
 
     const {data, isLoading, hasNextPage, fetchNextPage, isFetchingNextPage} = useInfiniteQuery({
-        queryKey: ["books", {search: searchValue, status: "Borrowed"}],
+        queryKey: ["books", {search: searchValue, status: "Borrowed", sort: "borrowerDetails.returnDate"}],
         queryFn: getBooks,
         initialPageParam: 1,
         getNextPageParam: (lastPage) => {

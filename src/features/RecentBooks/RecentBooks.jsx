@@ -10,10 +10,12 @@ import LoadingRecentBooks from "./components/LoadingRecentBooks.jsx";
 
 function RecentBooks() {
 
-    const {data: books, isLoading} = useQuery({
+    const {data: books, isLoading, error} = useQuery({
         queryKey: ["recentBooks"],
         queryFn: getBooks,
     });
+
+    console.log(error)
 
     const {data: modalData, openModal, closeModal} = useModal();
 
