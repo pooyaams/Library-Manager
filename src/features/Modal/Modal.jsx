@@ -10,7 +10,6 @@ import toast from "react-hot-toast";
 import { borrowBook, deleteBook, returnBook } from "../../services/api.js";
 
 function Modal({ data, closeModal }) {
-    if (!data) return;
     const [borrowerInfo, setBorrowerInfo] = useState({ name: "", returnDate: "" });
 
     const queryClient = useQueryClient();
@@ -79,6 +78,8 @@ function Modal({ data, closeModal }) {
             toast.error("Please fill all fields.");
         }
     }
+
+    if (!data) return;
 
     return (
         <div id="book-modal" className="fixed inset-0 z-50">

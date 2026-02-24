@@ -15,8 +15,6 @@ function RecentBooks() {
         queryFn: getBooks,
     });
 
-    console.log(error)
-
     const {data: modalData, openModal, closeModal} = useModal();
 
     return (
