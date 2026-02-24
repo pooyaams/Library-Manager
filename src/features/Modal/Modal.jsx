@@ -66,9 +66,10 @@ function Modal({ data, closeModal }) {
     });
 
     const borrowBookHandler = () => {
-        if (borrowerInfo.name !== "" && borrowerInfo.dueDate !== "") {
-            const returnDate = new Date(borrowerInfo.dueDate);
+        if (borrowerInfo.name !== "" && borrowerInfo.returnDate !== "") {
+            const returnDate = new Date(borrowerInfo.returnDate);
             const today = new Date();
+
             
             if (returnDate.getDate() < today.getDate()) {
                 toast.error("return date can not be in the past.");

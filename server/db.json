@@ -356,8 +356,12 @@
       "publishedDate": "2024/02/19",
       "isbn": "978-1-4028-9455",
       "genre": "Psychology",
-      "status": "Available",
-      "createdAt": "2024-01-30T09:20:00Z"
+      "status": "Borrowed",
+      "createdAt": "2024-01-30T09:20:00Z",
+      "borrowerDetails": {
+        "name": "pooya",
+        "returnDate": "2030-12-24"
+      }
     },
     {
       "id": "56",
@@ -410,20 +414,8 @@
       "createdAt": "2024-02-03T15:30:00Z",
       "borrowerDetails": {
         "name": "pooya",
-        "returnDate": "2026-03-14"
+        "returnDate": "2026-02-25"
       }
-    },
-    {
-      "id": "60",
-      "title": "Sapiens",
-      "author": "Yuval Noah Harari",
-      "cover": "https://picsum.photos/seed/book60/300/450",
-      "publishedDate": "2024/09/15",
-      "isbn": "978-1-4028-9460",
-      "genre": "Anthropology",
-      "status": "Available",
-      "createdAt": "2024-02-04T09:00:00Z",
-      "borrowerDetails": {}
     }
   ]
 }
